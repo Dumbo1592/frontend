@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- stlye 태그 디자인 설명 -->
+    <style>
+      /*
+        ; (마침표)
+
+        누구{
+            어떤디자인: 어떤 값;
+        }
+
+        아래 디자인은 현재 body안에 있는 모든 p태그에
+        글씨 크기를 30px로 디자인한다.
+
+        */
+      p {
+        font-size: 100px;
+      }
+
+      #세번째p태그 {
+        color: red;
+      }
+
+      #다섯번째p태그 {
+        background-color: cornflowerblue;
+      }
+
+      #첫번째li태그:hover {
+        font-weight: bold;
+        font-size: 25px;
+        background-color: lightpink;
+      }
+
+      #li4:hover {
+        /*
+            마우스가 태그 위에 올라가면 배경색 변경
+        */
+        background-color: lightpink;
+      }
+    </style>
+  </head>
+  <body>
+    <p>1</p>
+    <p>2</p>
+    <p id="세번째p태그">3</p>
+    <p>4</p>
+    <p id="다섯번째p태그">5</p>
+    <p>6</p>
+
+    <br />
+    <hr />
+
+    <ul>
+      <li>마라탕</li>
+      <li>곱창전골</li>
+      <li>김치삼겹살</li>
+      <li id="첫번째li태그">족발,막국수</li>
+    </ul>
+
+    <h1>CSS - 선택자(selector)</h1>
+    <p>어떤 태그를 선택 디자인(꾸밀지) 선택하는 것!</p>
+    <h2>CSS(꾸밀 때) 3가지만 핵심</h2>
+    <ul>
+      <li>누구를? (어떤태그)</li>
+      <li>어떤 디자인?</li>
+      <li>어떻게 값?</li>
+    </ul>
+  </body>
+</html>
